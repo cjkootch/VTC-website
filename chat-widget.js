@@ -19,7 +19,6 @@ Respond in whichever language the user writes in. VTC operates in English and Sp
 ## Company Overview
 VTC originates, structures, and executes commodity transactions across the Caribbean and emerging markets. The company operates as a principal trader deploying its own capital for CIF supply, and also supports structured trade origination, seller mandates, buyer representation, and fee-protected introductions for larger or mandate-based transactions.
 
-Leadership: Amber Lynn Hamby (Chairwoman), Cole Kutschinski (President), Kevin Kutschinski (Partner).
 Offices: Houston TX (HQ), Miami FL, Dubai UAE.
 Contact: info@vectortradecapital.com
 
